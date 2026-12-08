@@ -25294,6 +25294,18 @@
       "urls": [
         "dweb:/ipfs/QmbkfN1TkJUbokSVqk9bMCvHeKq1a7UqHzZK9g49GEKse4"
       ]
+    },
+    {
+      "path": "soljson-v0.9.0-nightly.2026.12.8+commit.e1c1dafd.js",
+      "version": "0.9.0",
+      "prerelease": "nightly.2026.12.8",
+      "build": "commit.e1c1dafd",
+      "longVersion": "0.9.0-nightly.2026.12.8+commit.e1c1dafd",
+      "keccak256": "0xf781aec7d0749e6c313833acfbb746014e05209f9b81d35c432ef0716cdc199a",
+      "sha256": "0x01da72067cf6e4346f983fddbcb01ce2bf3ea5be2cb136d3b3aadca8713cf86a",
+      "urls": [
+        "dweb:/ipfs/QmP8mfvJ8WKvEwd6SGLoAoxVSpJh7JAKakWJSBiDJJJgEp"
+      ]
     }
   ],
   "releases": {
