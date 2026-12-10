@@ -1,1 +1,1 @@
-soljson-v0.9.1-nightly.2026.12.8+commit.2f47aa10.js
+soljson-v0.9.1-nightly.2026.12.10+commit.5fdd318f.js
